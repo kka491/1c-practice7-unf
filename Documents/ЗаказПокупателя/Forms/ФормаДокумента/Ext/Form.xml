@@ -604,6 +604,13 @@
 										<Event name="OnChange">ДатаПриИзменении</Event>
 									</Events>
 								</InputField>
+								<CheckBoxField name="_СрочныйЗаказ" id="3310">
+									<DataPath>Объект._СрочныйЗаказ</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="_СрочныйЗаказКонтекстноеМеню" id="3311"/>
+									<ExtendedTooltip name="_СрочныйЗаказРасширеннаяПодсказка" id="3312"/>
+								</CheckBoxField>
 							</ChildItems>
 						</UsualGroup>
 						<InputField name="ВидОперации" id="1629" DisplayImportance="VeryHigh">
