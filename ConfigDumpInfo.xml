@@ -27039,8 +27039,8 @@
 		<Metadata name="CommonModule.ОбщегоНазначенияСобытияФормИСКлиентПереопределяемый.Module" id="a2486758-f03e-4778-83fe-4c1d482c6eff.0" configVersion="9275477f39e6fc41b34290bbbc31c0e900000000"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияСобытияФормИСПереопределяемый" id="7e7d7f6b-4084-4a16-b2e3-481f3da5f204" configVersion="44ce3ef7ed675847954af7629e89dc8d00000000"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияСобытияФормИСПереопределяемый.Module" id="7e7d7f6b-4084-4a16-b2e3-481f3da5f204.0" configVersion="479204198bfa474a8e1108803251b87200000000"/>
-		<Metadata name="CommonModule.ОбщегоНазначенияУНФ" id="dc71056c-75b6-4490-81f2-b1b9e1942616" configVersion="672fd91a2dab154eb5f38499ee3baf8200000000"/>
-		<Metadata name="CommonModule.ОбщегоНазначенияУНФ.Module" id="dc71056c-75b6-4490-81f2-b1b9e1942616.0" configVersion="02c4e9fcd17226418ec87dbe946b231200000000"/>
+		<Metadata name="CommonModule.ОбщегоНазначенияУНФ" id="dc71056c-75b6-4490-81f2-b1b9e1942616" configVersion="9ddc8f8cede1de4db0f11a74684786d700000000"/>
+		<Metadata name="CommonModule.ОбщегоНазначенияУНФ.Module" id="dc71056c-75b6-4490-81f2-b1b9e1942616.0" configVersion="c5e6fea50939e04dad3168831a544f0e00000000"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияУНФВызовСервера" id="c807be16-7578-4668-992f-deee7d2ab047" configVersion="d3d6cfef381f8643b808525ca3f3b42600000000"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияУНФВызовСервера.Module" id="c807be16-7578-4668-992f-deee7d2ab047.0" configVersion="f137d086a45d6a4aa7f12dc17033b69f00000000"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияУНФКлиент" id="84a8e1ff-0b71-4933-89f1-a18323df35cb" configVersion="f48fae473b48b04cbec0c45e81bd0ac700000000"/>
